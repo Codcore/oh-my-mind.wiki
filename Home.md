@@ -1,3 +1,5 @@
 During various life processes such as studying, planning, working, and even resting, we gather a lot of information of information of varying severity and type, that need to be stored somewhere. Usually this important function is being performed by our overloaded minds. Sometimes we use notebooks, but usually it is very hard to find needed information among of myriads of notes.
 
 **_«Oh my mind»_** is a project of web-service, which tries to solve problem with forgetting and organizing all small and not so small pieces of information which you would like to remember - notes, lists, photos, audio's and video clips. It designed to store and organize information in smart way by flexible tagging system and "divide and rule"  approach.
+
+![](http://piccy.info/view3/13302966/93a921cd2c7636d9ca0536a2469e3042/)
