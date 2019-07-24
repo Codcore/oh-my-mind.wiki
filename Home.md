@@ -8,10 +8,22 @@ So, briefly, we have:
 
 2. `Tag` - label that determines the subject of `minders`. `Tag` have level from `0` to `10`. `Tag` with `0` level are top-level tag, and `tags` of other levels are complementary, they just clarifies the main, top-level `Tag`. For example, `Rails` and `NodeJs` are top-level tags, as they determine a domain of knowledge. `api` and `recipes` are tags with level `1`. 
 
-3. `Index` - a collection (list) of minders, selected by given tags. So, If we add some minders with above tags, we can have next index (let's call it 'Development`):
+3. `Index` - a collection (list) of minders, selected by given tags. So, If we add some minders with above tags, we can have next automatically built index (let's call it 'Development`):
 
 * `Rails`
   * `api`
-* * *
+    * Rails API Minder 1
+    * Rails API Minder 2
+    * ...
+* `NodeJs`
+  * `api`
+    * NodeJs API Minder 1
+    * NodeJs API Minder 2
+    * ...
+  * `recipes`
+    * NodeJs recipe 1
+    * ...
+
+Index only built for not empty combination of tags (which have minders). For example, we haven't minders under `Rails` `recipes`, so we don't include this tag to the index.
 
 ![](http://i.piccy.info/i9/09339ef5f4b931a22f90c5b6357c3893/1564002540/50538/1329505/Oh_my_mind.png)
