@@ -11,7 +11,7 @@ So, briefly, we have:
 3. `Index` - a collection (list) of minders, selected by given tags. So, If we add some minders with above tags, we can have next index (let's call it 'Development`):
 
 * `Rails`
-* * `api`
+** `api`
 * * *
 
 ![](http://i.piccy.info/i9/09339ef5f4b931a22f90c5b6357c3893/1564002540/50538/1329505/Oh_my_mind.png)
