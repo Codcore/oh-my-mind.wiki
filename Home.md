@@ -32,7 +32,7 @@ Index only is built for not empty combination of tags (which have minders). For 
 
 There are 3 types of built-in, «native», automatically generated indexes:
 1. `Global` `Index` - index of all `minders`.
-2. `Index` for each top-level tag.
+2. `Index` for each top-level `Tag`.
 2. `Inbox` `Index` - index of untagged `minders`.
 
 
