@@ -2,4 +2,4 @@ During various life processes such as studying, planning, working, and even rest
 
 **_«Oh my mind»_** is a project of web-service, which tries to solve problem with forgetting and organizing all small and not so small pieces of information which you would like to remember - notes, lists, photos, audio's and video clips. It designed to store and organize information in smart way by flexible tagging system and "divide and rule"  approach.
 
-![](http://piccy.info/view3/13302966/93a921cd2c7636d9ca0536a2469e3042/)
+![](http://i.piccy.info/i9/09339ef5f4b931a22f90c5b6357c3893/1564002540/50538/1329505/Oh_my_mind.png)
