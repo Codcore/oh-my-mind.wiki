@@ -2,4 +2,16 @@ During various life processes such as studying, planning, working, and even rest
 
 **_«Oh my mind»_** is a project of web-service, which tries to solve problem with forgetting and organizing all small and not so small pieces of information which you would like to remember - notes, lists, photos, audio's and video clips. It designed to store and organize information in smart way by flexible tagging system and "divide and rule"  approach.
 
+So, briefly, we have:
+
+1. `Minder` - a independent, preferably indivisible unit of information. It can be text, markdown, html, list, photos, videos or audios, etc. Each type of minder is supposed to have own model, derived from abstract `Minder` model.
+
+2. `Tag` - label that determines the subject of `minders`. `Tag` have level from `0` to `10`. `Tag` with `0` level are top-level tag, and `tags` of other levels are complementary, they just clarifies the main, top-level `Tag`. For example, `Rails` and `NodeJs` are top-level tags, as they determine a domain of knowledge. `api` and `recipes` are tags with level `1`. 
+
+3. `Index` - a collection (list) of minders, selected by given tags. So, If we add some minders with above tags, we can have next index (let's call it 'Development`):
+
+* `Rails`
+* * `api`
+* * *
+
 ![](http://i.piccy.info/i9/09339ef5f4b931a22f90c5b6357c3893/1564002540/50538/1329505/Oh_my_mind.png)
