@@ -12,8 +12,6 @@ So, briefly, we have:
 
 3. `Index` - a collection (list) of minders, selected by given tags. So, If we add some minders with above tags, we can have next automatically built index (let's call it 'Development`):
 
-4. `Workspace` - the «box» for collection of `minders`, `tags` and `indexes`. 
-
 * `Rails`
   * `api`
     * Rails API Minder 1
